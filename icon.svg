@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141412" />
+      <stop offset="100%" stop-color="#070706" />
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fd5306" />
+      <stop offset="100%" stop-color="#d84400" />
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+  </defs>
+
+  <!-- Fondo negro sólido limpio -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Marco sutil en naranja -->
+  <rect x="22" y="22" width="468" height="468" rx="94" fill="none" stroke="#fd5306" stroke-width="3" opacity="0.45" />
+
+  <!-- Barras laterales icónicas en naranja -->
+  <rect x="64" y="136" width="24" height="240" rx="12" fill="url(#barGrad)" filter="url(#dropShadow)" />
+  <rect x="424" y="136" width="24" height="240" rx="12" fill="url(#barGrad)" filter="url(#dropShadow)" />
+
+  <!-- Monograma ZFS -->
+  <text
+    x="256"
+    y="286"
+    font-family="Impact, 'Arial Black', sans-serif"
+    font-size="148"
+    font-weight="900"
+    letter-spacing="8"
+    fill="#edede7"
+    text-anchor="middle"
+    filter="url(#dropShadow)"
+  >ZFS</text>
+
+  <!-- Detalle naranja inferior -->
+  <rect x="176" y="324" width="160" height="8" rx="4" fill="url(#barGrad)" />
+  <text
+    x="256"
+    y="374"
+    font-family="'Courier New', monospace"
+    font-size="24"
+    font-weight="700"
+    letter-spacing="6"
+    fill="#b7b7b2"
+    text-anchor="middle"
+  >ZONA FITNESS SUR</text>
+</svg>

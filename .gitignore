@@ -1,0 +1,6 @@
+﻿.netlify/
+node_modules/
+google-apps-script.gs
+CONECTAR_GOOGLE_SHEETS.md
+dev-server.js
+package.json
